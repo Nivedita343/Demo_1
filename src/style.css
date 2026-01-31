@@ -1,0 +1,228 @@
+/* Main container */
+.main-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #fafafa;
+  gap: 50px;
+}
+
+/* Phone image section */
+.image-section {
+  display: none; /* hidden by default (mobile) */
+}
+
+.image-section img {
+  width: 380px;
+}
+
+/* Login section */
+.login-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Login box */
+.login-box {
+  width: 350px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Instagram logo image */
+.insta-logo {
+  width: 180px;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #fafafa;
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+}
+
+/* Login button */
+.login-btn {
+  width: 100%;
+  background: #4cb5f9;
+  color: white;
+  border: none;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #dbdbdb;
+}
+
+.divider p {
+  margin: 0 10px;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Text */
+.fb-login {
+  color: #385185;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.forgot {
+  margin-top: 14px;
+  font-size: 12px;
+  color: #00376b;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Signup box */
+.signup-box {
+  width: 350px;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  margin-top: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.signup-box span {
+  color: #0095f6;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Desktop only */
+@media (min-width: 768px) {
+  .image-section {
+    display: block; /* show phone image */
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .login-box,
+  .signup-box {
+    width: 90%;
+  }
+
+  .main-container {
+    gap: 0;
+  }
+}
+
+/* ================= FACEBOOK LOGIN ================= */
+
+.facebook-login {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+}
+
+.facebook-login button {
+  background: none;
+  border: none;
+  color: #385185;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fb-icon {
+  font-size: 18px;
+}
+
+/* PAGE LAYOUT */
+.page-container {
+  min-height: 100vh; /* full screen height */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push footer to bottom */
+.content {
+  flex: 1;
+}
+
+/* Footer fixed at bottom naturally */
+.footer {
+  width: 100%;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+/* Footer links */
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.footer ul li {
+  font-size: 12px;
+  color: gray;
+  cursor: pointer;
+}
+
+.footer ul li:hover {
+  text-decoration: underline;
+}
+
+.footer p {
+  font-size: 12px;
+  color: gray;
+}
+
+
+/* Get the app section */
+.get-app {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.get-app p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.app-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;   
+  gap: 12px;
+}
+
+.app-buttons img {
+  height: 40px;          
+  width: auto;
+  display: block;        
+}
